@@ -1,0 +1,11 @@
+Assignment 02 – Online Bookstore Management API
+Student: Muhammad Ali Zeb
+Registration No.: 24PWDSC0187
+Instructor: MD
+
+Included: Node.js/Express source, Mongoose model, API routes, request logging,
+global error handling, .env with local non-secret MongoDB URI, README,
+Postman collection, testing guide, updated title page DOCX and PDF report.
+
+Not included: video, cloud deployment, or live API URL. Test the project locally
+before submission. Never publish real database credentials to GitHub.
